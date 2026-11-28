@@ -20,7 +20,7 @@
   </text>
   <text x="362" y="42" text-anchor="middle" font-size="11" fill="#57606a"
         font-family="-apple-system, BlinkMacSystemFont, sans-serif">
-    4557 contributions in the last year
+    4699 contributions in the last year
   </text>
 
   <!-- Cycle clock -->
@@ -2109,61 +2109,61 @@
 
         <rect x="638" y="96" width="10" height="10" rx="2"
               fill="#40c463">
-          <title>2026-11-11: 20 contributions</title>
+          <title>2026-11-11: 23 contributions</title>
         </rect>
       
 
         <rect x="638" y="108" width="10" height="10" rx="2"
               fill="#40c463">
-          <title>2026-11-12: 21 contributions</title>
+          <title>2026-11-12: 28 contributions</title>
         </rect>
       
 
         <rect x="638" y="120" width="10" height="10" rx="2"
-              fill="#40c463">
-          <title>2026-11-13: 29 contributions</title>
+              fill="#216e39">
+          <title>2026-11-13: 46 contributions</title>
         </rect>
       
 
         <rect x="638" y="132" width="10" height="10" rx="2"
-              fill="#40c463">
-          <title>2026-11-14: 26 contributions</title>
+              fill="#30a14e">
+          <title>2026-11-14: 33 contributions</title>
         </rect>
       
 
         <rect x="650" y="60" width="10" height="10" rx="2"
-              fill="#30a14e">
-          <title>2026-11-15: 36 contributions</title>
+              fill="#216e39">
+          <title>2026-11-15: 57 contributions</title>
         </rect>
       
 
         <rect x="650" y="72" width="10" height="10" rx="2"
-              fill="#40c463">
-          <title>2026-11-16: 26 contributions</title>
+              fill="#30a14e">
+          <title>2026-11-16: 30 contributions</title>
         </rect>
       
 
         <rect x="650" y="84" width="10" height="10" rx="2"
               fill="#40c463">
-          <title>2026-11-17: 15 contributions</title>
+          <title>2026-11-17: 20 contributions</title>
         </rect>
       
 
         <rect x="650" y="96" width="10" height="10" rx="2"
               fill="#40c463">
-          <title>2026-11-18: 25 contributions</title>
+          <title>2026-11-18: 29 contributions</title>
         </rect>
       
 
         <rect x="650" y="108" width="10" height="10" rx="2"
               fill="#9be9a8">
-          <title>2026-11-19: 13 contributions</title>
+          <title>2026-11-19: 14 contributions</title>
         </rect>
       
 
         <rect x="650" y="120" width="10" height="10" rx="2"
               fill="#9be9a8">
-          <title>2026-11-20: 13 contributions</title>
+          <title>2026-11-20: 14 contributions</title>
         </rect>
       
 
@@ -2174,38 +2174,44 @@
       
 
         <rect x="662" y="60" width="10" height="10" rx="2"
-              fill="#40c463">
-          <title>2026-11-22: 28 contributions</title>
+              fill="#30a14e">
+          <title>2026-11-22: 36 contributions</title>
         </rect>
       
 
         <rect x="662" y="72" width="10" height="10" rx="2"
               fill="#40c463">
-          <title>2026-11-23: 24 contributions</title>
+          <title>2026-11-23: 25 contributions</title>
         </rect>
       
 
         <rect x="662" y="84" width="10" height="10" rx="2"
               fill="#40c463">
-          <title>2026-11-24: 23 contributions</title>
+          <title>2026-11-24: 25 contributions</title>
         </rect>
       
 
         <rect x="662" y="96" width="10" height="10" rx="2"
               fill="#30a14e">
-          <title>2026-11-25: 38 contributions</title>
+          <title>2026-11-25: 39 contributions</title>
         </rect>
       
 
         <rect x="662" y="108" width="10" height="10" rx="2"
               fill="#40c463">
-          <title>2026-11-26: 17 contributions</title>
+          <title>2026-11-26: 18 contributions</title>
         </rect>
       
 
         <rect x="662" y="120" width="10" height="10" rx="2"
               fill="#40c463">
-          <title>2026-11-27: 21 contributions</title>
+          <title>2026-11-27: 23 contributions</title>
+        </rect>
+      
+
+        <rect x="662" y="132" width="10" height="10" rx="2"
+              fill="#216e39">
+          <title>2026-11-28: 57 contributions</title>
         </rect>
       
   </g>
@@ -5795,6 +5801,27 @@
           </circle>
           <circle cx="522" cy="281" r="1.5" fill="#6B5310" opacity="0">
             <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8118;0.8294;0.8529;0.8706;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </circle>
+        </g>
+      
+
+        <g>
+          <ellipse cx="543" cy="189" rx="2" ry="2.8" fill="#8B6914" opacity="0"
+                   transform="rotate(30,543,189)">
+            <animate attributeName="opacity" values="0;0;0.9;0.9;0;0" keyTimes="0;0.7929;0.7959;0.8165;0.8224;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="cx" values="543;543;532.5;522;522;543;543" keyTimes="0;0.7929;0.8047;0.8165;0.95;0.955;1" keySplines="0 0 1 1;0.3 0 0.7 1;0.3 0 0.7 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="cy" values="189;189;174;298;298;189;189" keyTimes="0;0.7929;0.8047;0.8165;0.95;0.955;1" keySplines="0 0 1 1;0.1 0 0.5 1;0.5 0 1 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </ellipse>
+          <circle cx="519" cy="300" r="1.5" fill="#8B7355" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.5;0;0" keyTimes="0;0.8135;0.8224;0.8312;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="cy" values="300;300;295;295;300;300" keyTimes="0;0.8135;0.8312;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="525" cy="300" r="1.2" fill="#8B7355" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.4;0;0" keyTimes="0;0.8147;0.8221;0.8294;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="cy" values="300;300;294;294;300;300" keyTimes="0;0.8147;0.8294;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="522" cy="298" r="1.5" fill="#6B5310" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8135;0.8312;0.8547;0.8724;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
           </circle>
         </g>
       
@@ -9551,6 +9578,33 @@
         <circle cx="522" cy="281" r="0" fill="none" stroke="#56c4f5" stroke-width="0.6" opacity="0">
           <animate attributeName="opacity" values="0;0;0.3;0;0" keyTimes="0;0.8294;0.8426;0.8559;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
           <animate attributeName="r" values="0;0;7;7;0;0" keyTimes="0;0.8294;0.8559;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+        </circle>
+      
+
+          <circle cx="612.1428571428571" cy="175" r="1.5" fill="#56c4f5" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.7;0.3;0;0" keyTimes="0;0.8165;0.8243;0.8322;0.84;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="cx" values="612.1428571428571;612.1428571428571;565.5714285714286;519;519;612.1428571428571;612.1428571428571" keyTimes="0;0.8165;0.8268;0.8371;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="cy" values="175;175;167;298;298;175;175" keyTimes="0;0.8165;0.8268;0.8371;0.95;0.955;1" keySplines="0 0 1 1;0.1 0 0.5 1;0.5 0 1 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </circle>
+        
+
+          <circle cx="612.1428571428571" cy="175" r="1.5" fill="#56c4f5" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.7;0.3;0;0" keyTimes="0;0.8188;0.8267;0.8345;0.8424;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="cx" values="612.1428571428571;612.1428571428571;567.0714285714286;522;522;612.1428571428571;612.1428571428571" keyTimes="0;0.8188;0.8291;0.8394;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="cy" values="175;175;167;298;298;175;175" keyTimes="0;0.8188;0.8291;0.8394;0.95;0.955;1" keySplines="0 0 1 1;0.1 0 0.5 1;0.5 0 1 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </circle>
+        
+
+          <circle cx="612.1428571428571" cy="175" r="1.5" fill="#56c4f5" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.7;0.3;0;0" keyTimes="0;0.8212;0.829;0.8369;0.8447;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="cx" values="612.1428571428571;612.1428571428571;568.5714285714286;525;525;612.1428571428571;612.1428571428571" keyTimes="0;0.8212;0.8315;0.8418;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="cy" values="175;175;167;298;298;175;175" keyTimes="0;0.8212;0.8315;0.8418;0.95;0.955;1" keySplines="0 0 1 1;0.1 0 0.5 1;0.5 0 1 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </circle>
+        
+
+        <circle cx="522" cy="298" r="0" fill="none" stroke="#56c4f5" stroke-width="0.6" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.3;0;0" keyTimes="0;0.8312;0.8444;0.8576;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          <animate attributeName="r" values="0;0;7;7;0;0" keyTimes="0;0.8312;0.8576;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
         </circle>
       
 
@@ -17820,7 +17874,7 @@
         <path d="M 482.5,240 L 493.5,240 L 495,254 L 481,254 Z"
               fill="#40c463" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.7482;0.7718;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-11: 20 contributions</title>
+          <title>2026-11-11: 23 contributions</title>
         </path>
       
 
@@ -17897,7 +17951,7 @@
         <path d="M 482.5,257 L 493.5,257 L 495,271 L 481,271 Z"
               fill="#40c463" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.7506;0.7741;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-12: 21 contributions</title>
+          <title>2026-11-12: 28 contributions</title>
         </path>
       
 
@@ -17972,9 +18026,9 @@
         
 
         <path d="M 482.5,274 L 493.5,274 L 495,288 L 481,288 Z"
-              fill="#40c463" opacity="0">
+              fill="#216e39" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.7529;0.7765;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-13: 29 contributions</title>
+          <title>2026-11-13: 46 contributions</title>
         </path>
       
 
@@ -17993,73 +18047,143 @@
       
 
           <line x1="482" y1="274" x2="482" y2="274"
-                stroke="#27ab4a" stroke-width="1.931478097103718" stroke-linecap="round" opacity="0">
+                stroke="#085520" stroke-width="1.931478097103718" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7824;0.7882;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="274;274;259.17560076795235;259.17560076795235;274;274" keyTimes="0;0.7824;0.8412;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="274;274;242.6406939322069;242.6406939322069;274;274" keyTimes="0;0.7824;0.8412;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
                      values="482;485.84377730128074;482"
                      dur="2.9916873736689014s" begin="cycle.begin+14.299999999999999s" repeatCount="indefinite"/>
           </line>
         
 
-          <line x1="486" y1="274" x2="486" y2="274"
-                stroke="#40c463" stroke-width="2.834368516413542" stroke-linecap="round" opacity="0">
+            <path d="M 482,274 Q 483.92188865064037,274 482,274" stroke="none"
+                  fill="#085520" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8147;0.8294;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 482,245.6406939322069 Q 483.1531331903842,244.6406939322069 482,245.6406939322069;M 482,245.6406939322069 Q 483.1531331903842,244.6406939322069 482,245.6406939322069;M 479,243.6406939322069 Q 483.92188865064037,240.6406939322069 485,243.6406939322069;M 479,243.6406939322069 Q 483.92188865064037,240.6406939322069 485,243.6406939322069;M 482,245.6406939322069 Q 483.1531331903842,244.6406939322069 482,245.6406939322069;M 482,245.6406939322069 Q 483.1531331903842,244.6406939322069 482,245.6406939322069" keyTimes="0;0.8147;0.8382;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="484.4" y1="274" x2="484.4" y2="274"
+                stroke="#216e39" stroke-width="2.834368516413542" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7847;0.7906;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="274;274;249.38435023758575;249.38435023758575;274;274" keyTimes="0;0.7847;0.8435;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="274;274;221.92843319489293;221.92843319489293;274;274" keyTimes="0;0.7847;0.8435;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="486;484.70845704312205;486"
+                     values="484.4;483.10845704312203;484.4"
                      dur="2.066725946229417s" begin="cycle.begin+14.339999999999998s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 486,274 Q 485.354228521561,274 486,274" stroke="none"
-                  fill="#40c463" opacity="0">
+            <path d="M 484.4,274 Q 483.754228521561,274 484.4,274" stroke="none"
+                  fill="#216e39" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8171;0.8318;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 486,252.38435023758575 Q 485.6125371129366,251.38435023758575 486,252.38435023758575;M 486,252.38435023758575 Q 485.6125371129366,251.38435023758575 486,252.38435023758575;M 483,250.38435023758575 Q 485.354228521561,247.38435023758575 489,250.38435023758575;M 483,250.38435023758575 Q 485.354228521561,247.38435023758575 489,250.38435023758575;M 486,252.38435023758575 Q 485.6125371129366,251.38435023758575 486,252.38435023758575;M 486,252.38435023758575 Q 485.6125371129366,251.38435023758575 486,252.38435023758575" keyTimes="0;0.8171;0.8406;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 484.4,224.92843319489293 Q 484.01253711293657,223.92843319489293 484.4,224.92843319489293;M 484.4,224.92843319489293 Q 484.01253711293657,223.92843319489293 484.4,224.92843319489293;M 481.4,222.92843319489293 Q 483.754228521561,219.92843319489293 487.4,222.92843319489293;M 481.4,222.92843319489293 Q 483.754228521561,219.92843319489293 487.4,222.92843319489293;M 484.4,224.92843319489293 Q 484.01253711293657,223.92843319489293 484.4,224.92843319489293;M 484.4,224.92843319489293 Q 484.01253711293657,223.92843319489293 484.4,224.92843319489293" keyTimes="0;0.8171;0.8406;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="490" y1="274" x2="490" y2="274"
-                stroke="#54d877" stroke-width="2.9513318781307816" stroke-linecap="round" opacity="0">
+          <line x1="486.8" y1="274" x2="486.8" y2="274"
+                stroke="#35824d" stroke-width="2.9513318781307816" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7871;0.7929;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="274;274;252.1064649663822;252.1064649663822;274;274" keyTimes="0;0.7871;0.8459;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="274;274;227.6867528135008;227.6867528135008;274;274" keyTimes="0;0.7871;0.8459;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="490;491.1647224098697;490"
+                     values="486.8;487.9647224098697;486.8"
                      dur="1.9864727296468119s" begin="cycle.begin+14.379999999999999s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 490,274 Q 490.58236120493484,274 490,274" stroke="none"
-                  fill="#54d877" opacity="0">
+            <path d="M 486.8,274 Q 487.38236120493485,274 486.8,274" stroke="none"
+                  fill="#35824d" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8194;0.8341;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 490,255.1064649663822 Q 490.3494167229609,254.1064649663822 490,255.1064649663822;M 490,255.1064649663822 Q 490.3494167229609,254.1064649663822 490,255.1064649663822;M 487,253.1064649663822 Q 490.58236120493484,250.1064649663822 493,253.1064649663822;M 487,253.1064649663822 Q 490.58236120493484,250.1064649663822 493,253.1064649663822;M 490,255.1064649663822 Q 490.3494167229609,254.1064649663822 490,255.1064649663822;M 490,255.1064649663822 Q 490.3494167229609,254.1064649663822 490,255.1064649663822" keyTimes="0;0.8194;0.8429;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 486.8,230.6867528135008 Q 487.1494167229609,229.6867528135008 486.8,230.6867528135008;M 486.8,230.6867528135008 Q 487.1494167229609,229.6867528135008 486.8,230.6867528135008;M 483.8,228.6867528135008 Q 487.38236120493485,225.6867528135008 489.8,228.6867528135008;M 483.8,228.6867528135008 Q 487.38236120493485,225.6867528135008 489.8,228.6867528135008;M 486.8,230.6867528135008 Q 487.1494167229609,229.6867528135008 486.8,230.6867528135008;M 486.8,230.6867528135008 Q 487.1494167229609,229.6867528135008 486.8,230.6867528135008" keyTimes="0;0.8194;0.8429;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="494" y1="274" x2="494" y2="274"
-                stroke="#27ab4a" stroke-width="2.3474354064050202" stroke-linecap="round" opacity="0">
+          <line x1="489.2" y1="274" x2="489.2" y2="274"
+                stroke="#085520" stroke-width="2.3474354064050202" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7894;0.7953;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="274;274;254.77082624921422;254.77082624921422;274;274" keyTimes="0;0.7894;0.8482;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="274;274;233.3229016810301;233.3229016810301;274;274" keyTimes="0;0.7894;0.8482;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="494;491.3794689590459;494"
+                     values="489.2;486.57946895904587;489.2"
                      dur="2.261684515143861s" begin="cycle.begin+14.419999999999998s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 494,274 Q 492.68973447952294,274 494,274" stroke="none"
-                  fill="#27ab4a" opacity="0">
+            <path d="M 489.2,274 Q 487.88973447952293,274 489.2,274" stroke="none"
+                  fill="#085520" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8218;0.8365;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 494,257.7708262492142 Q 493.21384068771374,256.7708262492142 494,257.7708262492142;M 494,257.7708262492142 Q 493.21384068771374,256.7708262492142 494,257.7708262492142;M 491,255.77082624921422 Q 492.68973447952294,252.77082624921422 497,255.77082624921422;M 491,255.77082624921422 Q 492.68973447952294,252.77082624921422 497,255.77082624921422;M 494,257.7708262492142 Q 493.21384068771374,256.7708262492142 494,257.7708262492142;M 494,257.7708262492142 Q 493.21384068771374,256.7708262492142 494,257.7708262492142" keyTimes="0;0.8218;0.8453;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 489.2,236.3229016810301 Q 488.41384068771373,235.3229016810301 489.2,236.3229016810301;M 489.2,236.3229016810301 Q 488.41384068771373,235.3229016810301 489.2,236.3229016810301;M 486.2,234.3229016810301 Q 487.88973447952293,231.3229016810301 492.2,234.3229016810301;M 486.2,234.3229016810301 Q 487.88973447952293,231.3229016810301 492.2,234.3229016810301;M 489.2,236.3229016810301 Q 488.41384068771373,235.3229016810301 489.2,236.3229016810301;M 489.2,236.3229016810301 Q 488.41384068771373,235.3229016810301 489.2,236.3229016810301" keyTimes="0;0.8218;0.8453;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
+          <line x1="491.6" y1="274" x2="491.6" y2="274"
+                stroke="#216e39" stroke-width="2.9344758774695947" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7918;0.7976;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="274;274;226.12535989252046;226.12535989252046;274;274" keyTimes="0;0.7918;0.8506;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="491.6;495.1650792112483;491.6"
+                     dur="2.534374663835115s" begin="cycle.begin+14.459999999999999s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 491.6,274 Q 493.3825396056242,274 491.6,274" stroke="none"
+                  fill="#216e39" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8241;0.8388;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 491.6,229.12535989252046 Q 492.6695237633745,228.12535989252046 491.6,229.12535989252046;M 491.6,229.12535989252046 Q 492.6695237633745,228.12535989252046 491.6,229.12535989252046;M 488.6,227.12535989252046 Q 493.3825396056242,224.12535989252046 494.6,227.12535989252046;M 488.6,227.12535989252046 Q 493.3825396056242,224.12535989252046 494.6,227.12535989252046;M 491.6,229.12535989252046 Q 492.6695237633745,228.12535989252046 491.6,229.12535989252046;M 491.6,229.12535989252046 Q 492.6695237633745,228.12535989252046 491.6,229.12535989252046" keyTimes="0;0.8241;0.8476;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="494" y1="274" x2="494" y2="274"
+                stroke="#35824d" stroke-width="1.9694152259307884" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7941;0.8;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="274;274;236.71867629628787;236.71867629628787;274;274" keyTimes="0;0.7941;0.8529;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="494;490.4431995341711;494"
+                     dur="2.0132350835407125s" begin="cycle.begin+14.499999999999998s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 494,274 Q 492.22159976708554,274 494,274" stroke="none"
+                  fill="#35824d" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8265;0.8412;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 494,239.71867629628787 Q 492.93295986025134,238.71867629628787 494,239.71867629628787;M 494,239.71867629628787 Q 492.93295986025134,238.71867629628787 494,239.71867629628787;M 491,237.71867629628787 Q 492.22159976708554,234.71867629628787 497,237.71867629628787;M 491,237.71867629628787 Q 492.22159976708554,234.71867629628787 497,237.71867629628787;M 494,239.71867629628787 Q 492.93295986025134,238.71867629628787 494,239.71867629628787;M 494,239.71867629628787 Q 492.93295986025134,238.71867629628787 494,239.71867629628787" keyTimes="0;0.8265;0.85;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <ellipse cx="488" cy="272" rx="0" ry="0" fill="#216e39" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.3;0.3;0;0" keyTimes="0;0.8;0.8176;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="rx" values="0;0;8;8;0;0" keyTimes="0;0.8;0.8294;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="ry" values="0;0;4;4;0;0" keyTimes="0;0.8;0.8294;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </ellipse>
+        
+
+          <line x1="488" y1="224" x2="488" y2="219"
+                stroke="#30a14e" stroke-width="1.2" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.8412;0.8588;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </line>
+        
+
+          <g opacity="0">
+            <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.8471;0.8706;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <circle cx="491.5" cy="216" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="489.0815594803123" cy="219.32869780703302" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="485.1684405196877" cy="218.05724838302365" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="485.1684405196877" cy="213.94275161697635" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="489.0815594803123" cy="212.67130219296695" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="488" cy="216" r="2" fill="#ffd93d">
+              <animate attributeName="r" values="1.8;2.5;1.8" dur="3s" begin="cycle.begin+14.399999999999999s" repeatCount="indefinite"/>
+            </circle>
+          </g>
+        
+
         <path d="M 482.5,291 L 493.5,291 L 495,305 L 481,305 Z"
-              fill="#40c463" opacity="0">
+              fill="#30a14e" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.7553;0.7788;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-14: 26 contributions</title>
+          <title>2026-11-14: 33 contributions</title>
         </path>
       
 
@@ -18078,73 +18202,106 @@
       
 
           <line x1="482" y1="291" x2="482" y2="291"
-                stroke="#27ab4a" stroke-width="2.376090871136694" stroke-linecap="round" opacity="0">
+                stroke="#178835" stroke-width="2.376090871136694" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7847;0.7906;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="291;291;273.1215838173682;273.1215838173682;291;291" keyTimes="0;0.7847;0.8435;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;263.49474433441264;263.49474433441264;291;291" keyTimes="0;0.7847;0.8435;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
                      values="482;484.49890627312743;482"
                      dur="2.0566654843436027s" begin="cycle.begin+14.34s" repeatCount="indefinite"/>
           </line>
         
 
-          <line x1="486" y1="291" x2="486" y2="291"
-                stroke="#40c463" stroke-width="2.339832249515166" stroke-linecap="round" opacity="0">
+            <path d="M 482,291 Q 483.2494531365637,291 482,291" stroke="none"
+                  fill="#178835" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8171;0.8318;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 482,266.49474433441264 Q 482.74967188193824,265.49474433441264 482,266.49474433441264;M 482,266.49474433441264 Q 482.74967188193824,265.49474433441264 482,266.49474433441264;M 479,264.49474433441264 Q 483.2494531365637,261.49474433441264 485,264.49474433441264;M 479,264.49474433441264 Q 483.2494531365637,261.49474433441264 485,264.49474433441264;M 482,266.49474433441264 Q 482.74967188193824,265.49474433441264 482,266.49474433441264;M 482,266.49474433441264 Q 482.74967188193824,265.49474433441264 482,266.49474433441264" keyTimes="0;0.8171;0.8406;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="485" y1="291" x2="485" y2="291"
+                stroke="#30a14e" stroke-width="2.339832249515166" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7871;0.7929;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="291;291;269.5668051379006;269.5668051379006;291;291" keyTimes="0;0.7871;0.8459;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;258.0258540583086;258.0258540583086;291;291" keyTimes="0;0.7871;0.8459;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="486;482.15049838596315;486"
+                     values="485;481.15049838596315;485"
                      dur="2.32779981581175s" begin="cycle.begin+14.379999999999999s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 486,291 Q 484.0752491929816,291 486,291" stroke="none"
-                  fill="#40c463" opacity="0">
+            <path d="M 485,291 Q 483.0752491929816,291 485,291" stroke="none"
+                  fill="#30a14e" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8194;0.8341;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 486,272.5668051379006 Q 484.84514951578893,271.5668051379006 486,272.5668051379006;M 486,272.5668051379006 Q 484.84514951578893,271.5668051379006 486,272.5668051379006;M 483,270.5668051379006 Q 484.0752491929816,267.5668051379006 489,270.5668051379006;M 483,270.5668051379006 Q 484.0752491929816,267.5668051379006 489,270.5668051379006;M 486,272.5668051379006 Q 484.84514951578893,271.5668051379006 486,272.5668051379006;M 486,272.5668051379006 Q 484.84514951578893,271.5668051379006 486,272.5668051379006" keyTimes="0;0.8194;0.8429;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 485,261.0258540583086 Q 483.84514951578893,260.0258540583086 485,261.0258540583086;M 485,261.0258540583086 Q 483.84514951578893,260.0258540583086 485,261.0258540583086;M 482,259.0258540583086 Q 483.0752491929816,256.0258540583086 488,259.0258540583086;M 482,259.0258540583086 Q 483.0752491929816,256.0258540583086 488,259.0258540583086;M 485,261.0258540583086 Q 483.84514951578893,260.0258540583086 485,261.0258540583086;M 485,261.0258540583086 Q 483.84514951578893,260.0258540583086 485,261.0258540583086" keyTimes="0;0.8194;0.8429;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="490" y1="291" x2="490" y2="291"
-                stroke="#54d877" stroke-width="1.8799566953457543" stroke-linecap="round" opacity="0">
+          <line x1="488" y1="291" x2="488" y2="291"
+                stroke="#44b562" stroke-width="1.8799566953457543" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7894;0.7953;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="291;291;266.5028158302039;266.5028158302039;291;291" keyTimes="0;0.7894;0.8482;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;253.3120243541598;253.3120243541598;291;291" keyTimes="0;0.7894;0.8482;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="490;493.9757371526739;490"
+                     values="488;491.9757371526739;488"
                      dur="2.436709471785639s" begin="cycle.begin+14.42s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 490,291 Q 491.98786857633695,291 490,291" stroke="none"
-                  fill="#54d877" opacity="0">
+            <path d="M 488,291 Q 489.98786857633695,291 488,291" stroke="none"
+                  fill="#44b562" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8218;0.8365;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 490,269.5028158302039 Q 491.1927211458022,268.5028158302039 490,269.5028158302039;M 490,269.5028158302039 Q 491.1927211458022,268.5028158302039 490,269.5028158302039;M 487,267.5028158302039 Q 491.98786857633695,264.5028158302039 493,267.5028158302039;M 487,267.5028158302039 Q 491.98786857633695,264.5028158302039 493,267.5028158302039;M 490,269.5028158302039 Q 491.1927211458022,268.5028158302039 490,269.5028158302039;M 490,269.5028158302039 Q 491.1927211458022,268.5028158302039 490,269.5028158302039" keyTimes="0;0.8218;0.8453;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 488,256.3120243541598 Q 489.1927211458022,255.3120243541598 488,256.3120243541598;M 488,256.3120243541598 Q 489.1927211458022,255.3120243541598 488,256.3120243541598;M 485,254.3120243541598 Q 489.98786857633695,251.3120243541598 491,254.3120243541598;M 485,254.3120243541598 Q 489.98786857633695,251.3120243541598 491,254.3120243541598;M 488,256.3120243541598 Q 489.1927211458022,255.3120243541598 488,256.3120243541598;M 488,256.3120243541598 Q 489.1927211458022,255.3120243541598 488,256.3120243541598" keyTimes="0;0.8218;0.8453;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="494" y1="291" x2="494" y2="291"
-                stroke="#27ab4a" stroke-width="2.9676046469488937" stroke-linecap="round" opacity="0">
+          <line x1="491" y1="291" x2="491" y2="291"
+                stroke="#178835" stroke-width="2.9676046469488937" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7918;0.7976;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="291;291;266.1645080240073;266.1645080240073;291;291" keyTimes="0;0.7918;0.8506;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;252.7915508061651;252.7915508061651;291;291" keyTimes="0;0.7918;0.8506;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="494;490.09836561032535;494"
+                     values="491;487.09836561032535;491"
                      dur="1.7363771456759225s" begin="cycle.begin+14.459999999999999s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 494,291 Q 492.0491828051627,291 494,291" stroke="none"
-                  fill="#27ab4a" opacity="0">
+            <path d="M 491,291 Q 489.0491828051627,291 491,291" stroke="none"
+                  fill="#178835" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8241;0.8388;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 494,269.1645080240073 Q 492.8295096830976,268.1645080240073 494,269.1645080240073;M 494,269.1645080240073 Q 492.8295096830976,268.1645080240073 494,269.1645080240073;M 491,267.1645080240073 Q 492.0491828051627,264.1645080240073 497,267.1645080240073;M 491,267.1645080240073 Q 492.0491828051627,264.1645080240073 497,267.1645080240073;M 494,269.1645080240073 Q 492.8295096830976,268.1645080240073 494,269.1645080240073;M 494,269.1645080240073 Q 492.8295096830976,268.1645080240073 494,269.1645080240073" keyTimes="0;0.8241;0.8476;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 491,255.7915508061651 Q 489.8295096830976,254.7915508061651 491,255.7915508061651;M 491,255.7915508061651 Q 489.8295096830976,254.7915508061651 491,255.7915508061651;M 488,253.7915508061651 Q 489.0491828051627,250.7915508061651 494,253.7915508061651;M 488,253.7915508061651 Q 489.0491828051627,250.7915508061651 494,253.7915508061651;M 491,255.7915508061651 Q 489.8295096830976,254.7915508061651 491,255.7915508061651;M 491,255.7915508061651 Q 489.8295096830976,254.7915508061651 491,255.7915508061651" keyTimes="0;0.8241;0.8476;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
+          <line x1="494" y1="291" x2="494" y2="291"
+                stroke="#30a14e" stroke-width="2.567519335477118" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.7941;0.8;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;254.90782898673933;254.90782898673933;291;291" keyTimes="0;0.7941;0.8529;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="494;497.51416484738;494"
+                     dur="2.462960726744291s" begin="cycle.begin+14.5s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 494,291 Q 495.75708242369,291 494,291" stroke="none"
+                  fill="#30a14e" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8265;0.8412;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 494,257.90782898673933 Q 495.054249454214,256.90782898673933 494,257.90782898673933;M 494,257.90782898673933 Q 495.054249454214,256.90782898673933 494,257.90782898673933;M 491,255.90782898673933 Q 495.75708242369,252.90782898673933 497,255.90782898673933;M 491,255.90782898673933 Q 495.75708242369,252.90782898673933 497,255.90782898673933;M 494,257.90782898673933 Q 495.054249454214,256.90782898673933 494,257.90782898673933;M 494,257.90782898673933 Q 495.054249454214,256.90782898673933 494,257.90782898673933" keyTimes="0;0.8265;0.85;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <ellipse cx="488" cy="289" rx="0" ry="0" fill="#30a14e" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.3;0.3;0;0" keyTimes="0;0.8024;0.82;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="rx" values="0;0;8;8;0;0" keyTimes="0;0.8024;0.8318;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="ry" values="0;0;4;4;0;0" keyTimes="0;0.8024;0.8318;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </ellipse>
+        
+
         <path d="M 499.5,189 L 510.5,189 L 512,203 L 498,203 Z"
-              fill="#30a14e" opacity="0">
+              fill="#216e39" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.7824;0.8059;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-15: 36 contributions</title>
+          <title>2026-11-15: 57 contributions</title>
         </path>
       
 
@@ -18163,9 +18320,9 @@
       
 
           <line x1="499" y1="189" x2="499" y2="189"
-                stroke="#178835" stroke-width="2.5702403808081726" stroke-linecap="round" opacity="0">
+                stroke="#085520" stroke-width="2.5702403808081726" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8118;0.8176;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="189;189;159.20562690155202;159.20562690155202;189;189" keyTimes="0;0.8118;0.8706;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;148.03273698963403;148.03273698963403;189;189" keyTimes="0;0.8118;0.8706;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
                      values="499;501.345376810933;499"
                      dur="2.1731886476155524s" begin="cycle.begin+14.799999999999999s" repeatCount="indefinite"/>
@@ -18173,96 +18330,133 @@
         
 
             <path d="M 499,189 Q 500.1726884054665,189 499,189" stroke="none"
-                  fill="#178835" opacity="0">
+                  fill="#085520" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8441;0.8588;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 499,162.20562690155202 Q 499.7036130432799,161.20562690155202 499,162.20562690155202;M 499,162.20562690155202 Q 499.7036130432799,161.20562690155202 499,162.20562690155202;M 496,160.20562690155202 Q 500.1726884054665,157.20562690155202 502,160.20562690155202;M 496,160.20562690155202 Q 500.1726884054665,157.20562690155202 502,160.20562690155202;M 499,162.20562690155202 Q 499.7036130432799,161.20562690155202 499,162.20562690155202;M 499,162.20562690155202 Q 499.7036130432799,161.20562690155202 499,162.20562690155202" keyTimes="0;0.8441;0.8676;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 499,151.03273698963403 Q 499.7036130432799,150.03273698963403 499,151.03273698963403;M 499,151.03273698963403 Q 499.7036130432799,150.03273698963403 499,151.03273698963403;M 496,149.03273698963403 Q 500.1726884054665,146.03273698963403 502,149.03273698963403;M 496,149.03273698963403 Q 500.1726884054665,146.03273698963403 502,149.03273698963403;M 499,151.03273698963403 Q 499.7036130432799,150.03273698963403 499,151.03273698963403;M 499,151.03273698963403 Q 499.7036130432799,150.03273698963403 499,151.03273698963403" keyTimes="0;0.8441;0.8676;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="502" y1="189" x2="502" y2="189"
-                stroke="#30a14e" stroke-width="2.14425460127386" stroke-linecap="round" opacity="0">
+          <line x1="501.4" y1="189" x2="501.4" y2="189"
+                stroke="#216e39" stroke-width="2.14425460127386" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8141;0.82;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="189;189;168.85175153953605;168.85175153953605;189;189" keyTimes="0;0.8141;0.8729;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;161.29615836686207;161.29615836686207;189;189" keyTimes="0;0.8141;0.8729;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="502;500.50214045191115;502"
+                     values="501.4;499.9021404519111;501.4"
                      dur="2.1773744582174914s" begin="cycle.begin+14.839999999999998s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 502,189 Q 501.2510702259556,189 502,189" stroke="none"
-                  fill="#30a14e" opacity="0">
+            <path d="M 501.4,189 Q 500.65107022595555,189 501.4,189" stroke="none"
+                  fill="#216e39" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8465;0.8612;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 502,171.85175153953605 Q 501.55064213557336,170.85175153953605 502,171.85175153953605;M 502,171.85175153953605 Q 501.55064213557336,170.85175153953605 502,171.85175153953605;M 499,169.85175153953605 Q 501.2510702259556,166.85175153953605 505,169.85175153953605;M 499,169.85175153953605 Q 501.2510702259556,166.85175153953605 505,169.85175153953605;M 502,171.85175153953605 Q 501.55064213557336,170.85175153953605 502,171.85175153953605;M 502,171.85175153953605 Q 501.55064213557336,170.85175153953605 502,171.85175153953605" keyTimes="0;0.8465;0.87;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 501.4,164.29615836686207 Q 500.95064213557333,163.29615836686207 501.4,164.29615836686207;M 501.4,164.29615836686207 Q 500.95064213557333,163.29615836686207 501.4,164.29615836686207;M 498.4,162.29615836686207 Q 500.65107022595555,159.29615836686207 504.4,162.29615836686207;M 498.4,162.29615836686207 Q 500.65107022595555,159.29615836686207 504.4,162.29615836686207;M 501.4,164.29615836686207 Q 500.95064213557333,163.29615836686207 501.4,164.29615836686207;M 501.4,164.29615836686207 Q 500.95064213557333,163.29615836686207 501.4,164.29615836686207" keyTimes="0;0.8465;0.87;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="505" y1="189" x2="505" y2="189"
-                stroke="#44b562" stroke-width="2.0380235441891275" stroke-linecap="round" opacity="0">
+          <line x1="503.8" y1="189" x2="503.8" y2="189"
+                stroke="#35824d" stroke-width="2.0380235441891275" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8165;0.8224;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="189;189;166.70654663803725;166.70654663803725;189;189" keyTimes="0;0.8165;0.8753;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;158.34650162730122;158.34650162730122;189;189" keyTimes="0;0.8165;0.8753;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="505;507.3446161047118;505"
+                     values="503.8;506.1446161047118;503.8"
                      dur="2.498389830324959s" begin="cycle.begin+14.879999999999999s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 505,189 Q 506.1723080523559,189 505,189" stroke="none"
-                  fill="#44b562" opacity="0">
+            <path d="M 503.8,189 Q 504.9723080523559,189 503.8,189" stroke="none"
+                  fill="#35824d" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8488;0.8635;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 505,169.70654663803725 Q 505.70338483141353,168.70654663803725 505,169.70654663803725;M 505,169.70654663803725 Q 505.70338483141353,168.70654663803725 505,169.70654663803725;M 502,167.70654663803725 Q 506.1723080523559,164.70654663803725 508,167.70654663803725;M 502,167.70654663803725 Q 506.1723080523559,164.70654663803725 508,167.70654663803725;M 505,169.70654663803725 Q 505.70338483141353,168.70654663803725 505,169.70654663803725;M 505,169.70654663803725 Q 505.70338483141353,168.70654663803725 505,169.70654663803725" keyTimes="0;0.8488;0.8724;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 503.8,161.34650162730122 Q 504.50338483141354,160.34650162730122 503.8,161.34650162730122;M 503.8,161.34650162730122 Q 504.50338483141354,160.34650162730122 503.8,161.34650162730122;M 500.8,159.34650162730122 Q 504.9723080523559,156.34650162730122 506.8,159.34650162730122;M 500.8,159.34650162730122 Q 504.9723080523559,156.34650162730122 506.8,159.34650162730122;M 503.8,161.34650162730122 Q 504.50338483141354,160.34650162730122 503.8,161.34650162730122;M 503.8,161.34650162730122 Q 504.50338483141354,160.34650162730122 503.8,161.34650162730122" keyTimes="0;0.8488;0.8724;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="508" y1="189" x2="508" y2="189"
-                stroke="#178835" stroke-width="1.8794458648440924" stroke-linecap="round" opacity="0">
+          <line x1="506.2" y1="189" x2="506.2" y2="189"
+                stroke="#085520" stroke-width="1.8794458648440924" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8188;0.8247;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="189;189;158.68266537511226;158.68266537511226;189;189" keyTimes="0;0.8188;0.8776;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;147.31366489077936;147.31366489077936;189;189" keyTimes="0;0.8188;0.8776;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="508;504.1073891416902;508"
+                     values="506.2;502.3073891416902;506.2"
                      dur="2.519755918392184s" begin="cycle.begin+14.919999999999998s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 508,189 Q 506.0536945708451,189 508,189" stroke="none"
-                  fill="#178835" opacity="0">
+            <path d="M 506.2,189 Q 504.2536945708451,189 506.2,189" stroke="none"
+                  fill="#085520" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8512;0.8659;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 508,161.68266537511226 Q 506.83221674250706,160.68266537511226 508,161.68266537511226;M 508,161.68266537511226 Q 506.83221674250706,160.68266537511226 508,161.68266537511226;M 505,159.68266537511226 Q 506.0536945708451,156.68266537511226 511,159.68266537511226;M 505,159.68266537511226 Q 506.0536945708451,156.68266537511226 511,159.68266537511226;M 508,161.68266537511226 Q 506.83221674250706,160.68266537511226 508,161.68266537511226;M 508,161.68266537511226 Q 506.83221674250706,160.68266537511226 508,161.68266537511226" keyTimes="0;0.8512;0.8747;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 506.2,150.31366489077936 Q 505.03221674250705,149.31366489077936 506.2,150.31366489077936;M 506.2,150.31366489077936 Q 505.03221674250705,149.31366489077936 506.2,150.31366489077936;M 503.2,148.31366489077936 Q 504.2536945708451,145.31366489077936 509.2,148.31366489077936;M 503.2,148.31366489077936 Q 504.2536945708451,145.31366489077936 509.2,148.31366489077936;M 506.2,150.31366489077936 Q 505.03221674250705,149.31366489077936 506.2,150.31366489077936;M 506.2,150.31366489077936 Q 505.03221674250705,149.31366489077936 506.2,150.31366489077936" keyTimes="0;0.8512;0.8747;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="511" y1="189" x2="511" y2="189"
-                stroke="#30a14e" stroke-width="1.8226252844078772" stroke-linecap="round" opacity="0">
+          <line x1="508.6" y1="189" x2="508.6" y2="189"
+                stroke="#216e39" stroke-width="1.8226252844078772" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8212;0.8271;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="189;189;152.90638500695786;152.90638500695786;189;189" keyTimes="0;0.8212;0.88;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;139.37127938456706;139.37127938456706;189;189" keyTimes="0;0.8212;0.88;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="511;512.6244024053422;511"
+                     values="508.6;510.2244024053421;508.6"
                      dur="2.4958938305768243s" begin="cycle.begin+14.959999999999999s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 511,189 Q 511.8122012026711,189 511,189" stroke="none"
-                  fill="#30a14e" opacity="0">
+            <path d="M 508.6,189 Q 509.4122012026711,189 508.6,189" stroke="none"
+                  fill="#216e39" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8535;0.8682;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 511,155.90638500695786 Q 511.48732072160266,154.90638500695786 511,155.90638500695786;M 511,155.90638500695786 Q 511.48732072160266,154.90638500695786 511,155.90638500695786;M 508,153.90638500695786 Q 511.8122012026711,150.90638500695786 514,153.90638500695786;M 508,153.90638500695786 Q 511.8122012026711,150.90638500695786 514,153.90638500695786;M 511,155.90638500695786 Q 511.48732072160266,154.90638500695786 511,155.90638500695786;M 511,155.90638500695786 Q 511.48732072160266,154.90638500695786 511,155.90638500695786" keyTimes="0;0.8535;0.8771;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 508.6,142.37127938456706 Q 509.0873207216027,141.37127938456706 508.6,142.37127938456706;M 508.6,142.37127938456706 Q 509.0873207216027,141.37127938456706 508.6,142.37127938456706;M 505.6,140.37127938456706 Q 509.4122012026711,137.37127938456706 511.6,140.37127938456706;M 505.6,140.37127938456706 Q 509.4122012026711,137.37127938456706 511.6,140.37127938456706;M 508.6,142.37127938456706 Q 509.0873207216027,141.37127938456706 508.6,142.37127938456706;M 508.6,142.37127938456706 Q 509.0873207216027,141.37127938456706 508.6,142.37127938456706" keyTimes="0;0.8535;0.8771;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <ellipse cx="505" cy="187" rx="0" ry="0" fill="#30a14e" opacity="0">
+          <line x1="511" y1="189" x2="511" y2="189"
+                stroke="#35824d" stroke-width="2.5960463367043305" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8235;0.8294;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;156.59623706298044;156.59623706298044;189;189" keyTimes="0;0.8235;0.8824;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="511;509.9637379911312;511"
+                     dur="2.1691849305585493s" begin="cycle.begin+14.999999999999998s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 511,189 Q 510.4818689955656,189 511,189" stroke="none"
+                  fill="#35824d" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8559;0.8706;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 511,159.59623706298044 Q 510.68912139733936,158.59623706298044 511,159.59623706298044;M 511,159.59623706298044 Q 510.68912139733936,158.59623706298044 511,159.59623706298044;M 508,157.59623706298044 Q 510.4818689955656,154.59623706298044 514,157.59623706298044;M 508,157.59623706298044 Q 510.4818689955656,154.59623706298044 514,157.59623706298044;M 511,159.59623706298044 Q 510.68912139733936,158.59623706298044 511,159.59623706298044;M 511,159.59623706298044 Q 510.68912139733936,158.59623706298044 511,159.59623706298044" keyTimes="0;0.8559;0.8794;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <ellipse cx="505" cy="187" rx="0" ry="0" fill="#216e39" opacity="0">
             <animate attributeName="opacity" values="0;0;0.3;0.3;0;0" keyTimes="0;0.8294;0.8471;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="rx" values="0;0;8;8;0;0" keyTimes="0;0.8294;0.8588;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="ry" values="0;0;4;4;0;0" keyTimes="0;0.8294;0.8588;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
           </ellipse>
         
 
+          <line x1="505" y1="139" x2="505" y2="134"
+                stroke="#30a14e" stroke-width="1.2" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.8706;0.8882;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </line>
+        
+
+          <g opacity="0">
+            <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.8765;0.9;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <circle cx="508.5" cy="131" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="506.0815594803123" cy="134.32869780703302" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="502.1684405196877" cy="133.05724838302365" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="502.1684405196877" cy="128.94275161697635" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="506.0815594803123" cy="127.67130219296696" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="505" cy="131" r="2" fill="#ffd93d">
+              <animate attributeName="r" values="1.8;2.5;1.8" dur="3s" begin="cycle.begin+14.899999999999999s" repeatCount="indefinite"/>
+            </circle>
+          </g>
+        
+
         <path d="M 499.5,206 L 510.5,206 L 512,220 L 498,220 Z"
-              fill="#40c463" opacity="0">
+              fill="#30a14e" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.7847;0.8082;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-16: 26 contributions</title>
+          <title>2026-11-16: 30 contributions</title>
         </path>
       
 
@@ -18281,9 +18475,9 @@
       
 
           <line x1="499" y1="206" x2="499" y2="206"
-                stroke="#27ab4a" stroke-width="2.5319221956890035" stroke-linecap="round" opacity="0">
+                stroke="#178835" stroke-width="2.5319221956890035" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8141;0.82;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="206;206;187.63159679735145;187.63159679735145;206;206" keyTimes="0;0.8141;0.8729;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="206;206;177.74091814977146;177.74091814977146;206;206" keyTimes="0;0.8141;0.8729;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
                      values="499;500.3237668568072;499"
                      dur="2.6952029950040015s" begin="cycle.begin+14.839999999999998s" repeatCount="indefinite"/>
@@ -18291,55 +18485,96 @@
         
 
             <path d="M 499,206 Q 499.6618834284036,206 499,206" stroke="none"
-                  fill="#27ab4a" opacity="0">
+                  fill="#178835" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8465;0.8612;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 499,190.63159679735145 Q 499.39713005704215,189.63159679735145 499,190.63159679735145;M 499,190.63159679735145 Q 499.39713005704215,189.63159679735145 499,190.63159679735145;M 496,188.63159679735145 Q 499.6618834284036,185.63159679735145 502,188.63159679735145;M 496,188.63159679735145 Q 499.6618834284036,185.63159679735145 502,188.63159679735145;M 499,190.63159679735145 Q 499.39713005704215,189.63159679735145 499,190.63159679735145;M 499,190.63159679735145 Q 499.39713005704215,189.63159679735145 499,190.63159679735145" keyTimes="0;0.8465;0.87;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 499,180.74091814977146 Q 499.39713005704215,179.74091814977146 499,180.74091814977146;M 499,180.74091814977146 Q 499.39713005704215,179.74091814977146 499,180.74091814977146;M 496,178.74091814977146 Q 499.6618834284036,175.74091814977146 502,178.74091814977146;M 496,178.74091814977146 Q 499.6618834284036,175.74091814977146 502,178.74091814977146;M 499,180.74091814977146 Q 499.39713005704215,179.74091814977146 499,180.74091814977146;M 499,180.74091814977146 Q 499.39713005704215,179.74091814977146 499,180.74091814977146" keyTimes="0;0.8465;0.87;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="503" y1="206" x2="503" y2="206"
-                stroke="#40c463" stroke-width="2.4127113256214217" stroke-linecap="round" opacity="0">
+          <line x1="502" y1="206" x2="502" y2="206"
+                stroke="#30a14e" stroke-width="2.4127113256214217" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8165;0.8224;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="206;206;185.26503609307747;185.26503609307747;206;206" keyTimes="0;0.8165;0.8753;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="206;206;174.1000555278115;174.1000555278115;206;206" keyTimes="0;0.8165;0.8753;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="503;500.7158423849223;503"
+                     values="502;499.7158423849223;502"
                      dur="1.8141501723981492s" begin="cycle.begin+14.879999999999997s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 503,206 Q 501.85792119246116,206 503,206" stroke="none"
-                  fill="#40c463" opacity="0">
+            <path d="M 502,206 Q 500.85792119246116,206 502,206" stroke="none"
+                  fill="#30a14e" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8488;0.8635;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 503,188.26503609307747 Q 502.3147527154767,187.26503609307747 503,188.26503609307747;M 503,188.26503609307747 Q 502.3147527154767,187.26503609307747 503,188.26503609307747;M 500,186.26503609307747 Q 501.85792119246116,183.26503609307747 506,186.26503609307747;M 500,186.26503609307747 Q 501.85792119246116,183.26503609307747 506,186.26503609307747;M 503,188.26503609307747 Q 502.3147527154767,187.26503609307747 503,188.26503609307747;M 503,188.26503609307747 Q 502.3147527154767,187.26503609307747 503,188.26503609307747" keyTimes="0;0.8488;0.8724;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 502,177.1000555278115 Q 501.3147527154767,176.1000555278115 502,177.1000555278115;M 502,177.1000555278115 Q 501.3147527154767,176.1000555278115 502,177.1000555278115;M 499,175.1000555278115 Q 500.85792119246116,172.1000555278115 505,175.1000555278115;M 499,175.1000555278115 Q 500.85792119246116,172.1000555278115 505,175.1000555278115;M 502,177.1000555278115 Q 501.3147527154767,176.1000555278115 502,177.1000555278115;M 502,177.1000555278115 Q 501.3147527154767,176.1000555278115 502,177.1000555278115" keyTimes="0;0.8488;0.8724;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="507" y1="206" x2="507" y2="206"
-                stroke="#54d877" stroke-width="2.90745768209199" stroke-linecap="round" opacity="0">
+          <line x1="505" y1="206" x2="505" y2="206"
+                stroke="#44b562" stroke-width="2.90745768209199" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8188;0.8247;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="206;206;191.37548232186873;191.37548232186873;206;206" keyTimes="0;0.8188;0.8776;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="206;206;183.5007420336442;183.5007420336442;206;206" keyTimes="0;0.8188;0.8776;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="507;508.2449713510214;507"
+                     values="505;506.2449713510214;505"
                      dur="2.394198243354458s" begin="cycle.begin+14.919999999999998s" repeatCount="indefinite"/>
           </line>
         
 
-          <line x1="511" y1="206" x2="511" y2="206"
-                stroke="#27ab4a" stroke-width="2.538508516822185" stroke-linecap="round" opacity="0">
+            <path d="M 505,206 Q 505.6224856755107,206 505,206" stroke="none"
+                  fill="#44b562" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8512;0.8659;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 505,186.5007420336442 Q 505.3734914053064,185.5007420336442 505,186.5007420336442;M 505,186.5007420336442 Q 505.3734914053064,185.5007420336442 505,186.5007420336442;M 502,184.5007420336442 Q 505.6224856755107,181.5007420336442 508,184.5007420336442;M 502,184.5007420336442 Q 505.6224856755107,181.5007420336442 508,184.5007420336442;M 505,186.5007420336442 Q 505.3734914053064,185.5007420336442 505,186.5007420336442;M 505,186.5007420336442 Q 505.3734914053064,185.5007420336442 505,186.5007420336442" keyTimes="0;0.8512;0.8747;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="508" y1="206" x2="508" y2="206"
+                stroke="#178835" stroke-width="2.538508516822185" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8212;0.8271;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="206;206;192.6228742837152;192.6228742837152;206;206" keyTimes="0;0.8212;0.88;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="206;206;185.41980659033106;185.41980659033106;206;206" keyTimes="0;0.8212;0.88;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="511;507.58542461941033;511"
+                     values="508;504.58542461941033;508"
                      dur="1.7323399891584814s" begin="cycle.begin+14.959999999999997s" repeatCount="indefinite"/>
           </line>
+        
+
+            <path d="M 508,206 Q 506.29271230970517,206 508,206" stroke="none"
+                  fill="#178835" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8535;0.8682;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 508,188.41980659033106 Q 506.9756273858231,187.41980659033106 508,188.41980659033106;M 508,188.41980659033106 Q 506.9756273858231,187.41980659033106 508,188.41980659033106;M 505,186.41980659033106 Q 506.29271230970517,183.41980659033106 511,186.41980659033106;M 505,186.41980659033106 Q 506.29271230970517,183.41980659033106 511,186.41980659033106;M 508,188.41980659033106 Q 506.9756273858231,187.41980659033106 508,188.41980659033106;M 508,188.41980659033106 Q 506.9756273858231,187.41980659033106 508,188.41980659033106" keyTimes="0;0.8535;0.8771;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="511" y1="206" x2="511" y2="206"
+                stroke="#30a14e" stroke-width="2.6828129225337762" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8235;0.8294;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="206;206;185.00410235316485;185.00410235316485;206;206" keyTimes="0;0.8235;0.8824;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="511;512.6462556453953;511"
+                     dur="2.243812546596564s" begin="cycle.begin+14.999999999999998s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 511,206 Q 511.82312782269764,206 511,206" stroke="none"
+                  fill="#30a14e" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8559;0.8706;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 511,188.00410235316485 Q 511.4938766936186,187.00410235316485 511,188.00410235316485;M 511,188.00410235316485 Q 511.4938766936186,187.00410235316485 511,188.00410235316485;M 508,186.00410235316485 Q 511.82312782269764,183.00410235316485 514,186.00410235316485;M 508,186.00410235316485 Q 511.82312782269764,183.00410235316485 514,186.00410235316485;M 511,188.00410235316485 Q 511.4938766936186,187.00410235316485 511,188.00410235316485;M 511,188.00410235316485 Q 511.4938766936186,187.00410235316485 511,188.00410235316485" keyTimes="0;0.8559;0.8794;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <ellipse cx="505" cy="204" rx="0" ry="0" fill="#30a14e" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.3;0.3;0;0" keyTimes="0;0.8318;0.8494;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="rx" values="0;0;8;8;0;0" keyTimes="0;0.8318;0.8612;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="ry" values="0;0;4;4;0;0" keyTimes="0;0.8318;0.8612;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </ellipse>
         
 
         <path d="M 499.5,223 L 510.5,223 L 512,237 L 498,237 Z"
               fill="#40c463" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.7871;0.8106;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-17: 15 contributions</title>
+          <title>2026-11-17: 20 contributions</title>
         </path>
       
 
@@ -18424,7 +18659,7 @@
         <path d="M 499.5,240 L 510.5,240 L 512,254 L 498,254 Z"
               fill="#40c463" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.7894;0.8129;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-18: 25 contributions</title>
+          <title>2026-11-18: 29 contributions</title>
         </path>
       
 
@@ -18509,7 +18744,7 @@
         <path d="M 499.5,257 L 510.5,257 L 512,271 L 498,271 Z"
               fill="#9be9a8" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.7918;0.8153;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-19: 13 contributions</title>
+          <title>2026-11-19: 14 contributions</title>
         </path>
       
 
@@ -18560,7 +18795,7 @@
         <path d="M 499.5,274 L 510.5,274 L 512,288 L 498,288 Z"
               fill="#9be9a8" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.7941;0.8176;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-20: 13 contributions</title>
+          <title>2026-11-20: 14 contributions</title>
         </path>
       
 
@@ -18660,9 +18895,9 @@
         
 
         <path d="M 516.5,189 L 527.5,189 L 529,203 L 515,203 Z"
-              fill="#40c463" opacity="0">
+              fill="#30a14e" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.8235;0.8471;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-22: 28 contributions</title>
+          <title>2026-11-22: 36 contributions</title>
         </path>
       
 
@@ -18681,9 +18916,9 @@
       
 
           <line x1="516" y1="189" x2="516" y2="189"
-                stroke="#27ab4a" stroke-width="2.302090927762765" stroke-linecap="round" opacity="0">
+                stroke="#178835" stroke-width="2.302090927762765" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8529;0.8588;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="189;189;165.8282908173287;165.8282908173287;189;189" keyTimes="0;0.8529;0.9118;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;153.35121664204416;153.35121664204416;189;189" keyTimes="0;0.8529;0.9118;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
                      values="516;519.595954549588;516"
                      dur="2.539499382627332s" begin="cycle.begin+15.499999999999998s" repeatCount="indefinite"/>
@@ -18691,63 +18926,96 @@
         
 
             <path d="M 516,189 Q 517.797977274794,189 516,189" stroke="none"
-                  fill="#27ab4a" opacity="0">
+                  fill="#178835" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8853;0.9;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 516,168.8282908173287 Q 517.0787863648764,167.8282908173287 516,168.8282908173287;M 516,168.8282908173287 Q 517.0787863648764,167.8282908173287 516,168.8282908173287;M 513,166.8282908173287 Q 517.797977274794,163.8282908173287 519,166.8282908173287;M 513,166.8282908173287 Q 517.797977274794,163.8282908173287 519,166.8282908173287;M 516,168.8282908173287 Q 517.0787863648764,167.8282908173287 516,168.8282908173287;M 516,168.8282908173287 Q 517.0787863648764,167.8282908173287 516,168.8282908173287" keyTimes="0;0.8853;0.9088;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 516,156.35121664204416 Q 517.0787863648764,155.35121664204416 516,156.35121664204416;M 516,156.35121664204416 Q 517.0787863648764,155.35121664204416 516,156.35121664204416;M 513,154.35121664204416 Q 517.797977274794,151.35121664204416 519,154.35121664204416;M 513,154.35121664204416 Q 517.797977274794,151.35121664204416 519,154.35121664204416;M 516,156.35121664204416 Q 517.0787863648764,155.35121664204416 516,156.35121664204416;M 516,156.35121664204416 Q 517.0787863648764,155.35121664204416 516,156.35121664204416" keyTimes="0;0.8853;0.9088;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="520" y1="189" x2="520" y2="189"
-                stroke="#40c463" stroke-width="2.6009233209675586" stroke-linecap="round" opacity="0">
+          <line x1="519" y1="189" x2="519" y2="189"
+                stroke="#30a14e" stroke-width="2.6009233209675586" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8553;0.8612;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="189;189;172.7787988342734;172.7787988342734;189;189" keyTimes="0;0.8553;0.9141;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;164.04430589888216;164.04430589888216;189;189" keyTimes="0;0.8553;0.9141;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="520;518.9657093009719;520"
+                     values="519;517.9657093009719;519"
                      dur="1.752568350606316s" begin="cycle.begin+15.539999999999997s" repeatCount="indefinite"/>
           </line>
         
 
-          <line x1="524" y1="189" x2="524" y2="189"
-                stroke="#54d877" stroke-width="2.713434399147809" stroke-linecap="round" opacity="0">
+            <path d="M 519,189 Q 518.4828546504859,189 519,189" stroke="none"
+                  fill="#30a14e" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8876;0.9024;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 519,167.04430589888216 Q 518.6897127902915,166.04430589888216 519,167.04430589888216;M 519,167.04430589888216 Q 518.6897127902915,166.04430589888216 519,167.04430589888216;M 516,165.04430589888216 Q 518.4828546504859,162.04430589888216 522,165.04430589888216;M 516,165.04430589888216 Q 518.4828546504859,162.04430589888216 522,165.04430589888216;M 519,167.04430589888216 Q 518.6897127902915,166.04430589888216 519,167.04430589888216;M 519,167.04430589888216 Q 518.6897127902915,166.04430589888216 519,167.04430589888216" keyTimes="0;0.8876;0.9112;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="522" y1="189" x2="522" y2="189"
+                stroke="#44b562" stroke-width="2.713434399147809" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8576;0.8635;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="189;189;170.7206890556272;170.7206890556272;189;189" keyTimes="0;0.8576;0.9165;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;160.87798316250337;160.87798316250337;189;189" keyTimes="0;0.8576;0.9165;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="524;525.6080342828282;524"
+                     values="522;523.6080342828282;522"
                      dur="2.5674972667539806s" begin="cycle.begin+15.579999999999998s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 524,189 Q 524.8040171414141,189 524,189" stroke="none"
-                  fill="#54d877" opacity="0">
+            <path d="M 522,189 Q 522.8040171414141,189 522,189" stroke="none"
+                  fill="#44b562" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.89;0.9047;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 524,173.7206890556272 Q 524.4824102848485,172.7206890556272 524,173.7206890556272;M 524,173.7206890556272 Q 524.4824102848485,172.7206890556272 524,173.7206890556272;M 521,171.7206890556272 Q 524.8040171414141,168.7206890556272 527,171.7206890556272;M 521,171.7206890556272 Q 524.8040171414141,168.7206890556272 527,171.7206890556272;M 524,173.7206890556272 Q 524.4824102848485,172.7206890556272 524,173.7206890556272;M 524,173.7206890556272 Q 524.4824102848485,172.7206890556272 524,173.7206890556272" keyTimes="0;0.89;0.9135;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 522,163.87798316250337 Q 522.4824102848485,162.87798316250337 522,163.87798316250337;M 522,163.87798316250337 Q 522.4824102848485,162.87798316250337 522,163.87798316250337;M 519,161.87798316250337 Q 522.8040171414141,158.87798316250337 525,161.87798316250337;M 519,161.87798316250337 Q 522.8040171414141,158.87798316250337 525,161.87798316250337;M 522,163.87798316250337 Q 522.4824102848485,162.87798316250337 522,163.87798316250337;M 522,163.87798316250337 Q 522.4824102848485,162.87798316250337 522,163.87798316250337" keyTimes="0;0.89;0.9135;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
 
-          <line x1="528" y1="189" x2="528" y2="189"
-                stroke="#27ab4a" stroke-width="1.9699665393243777" stroke-linecap="round" opacity="0">
+          <line x1="525" y1="189" x2="525" y2="189"
+                stroke="#178835" stroke-width="1.9699665393243777" stroke-linecap="round" opacity="0">
             <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.86;0.8659;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-            <animate attributeName="y2" values="189;189;170.30955365738555;170.30955365738555;189;189" keyTimes="0;0.86;0.9188;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;160.24546716520854;160.24546716520854;189;189" keyTimes="0;0.86;0.9188;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             <animate attributeName="x2"
-                     values="528;524.6696000403936;528"
+                     values="525;521.6696000403936;525"
                      dur="2.7916437346067142s" begin="cycle.begin+15.619999999999997s" repeatCount="indefinite"/>
           </line>
         
 
-            <path d="M 528,189 Q 526.3348000201968,189 528,189" stroke="none"
-                  fill="#27ab4a" opacity="0">
+            <path d="M 525,189 Q 523.3348000201968,189 525,189" stroke="none"
+                  fill="#178835" opacity="0">
               <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8924;0.9071;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
               <animate attributeName="d"
-                       values="M 528,173.30955365738555 Q 527.000880012118,172.30955365738555 528,173.30955365738555;M 528,173.30955365738555 Q 527.000880012118,172.30955365738555 528,173.30955365738555;M 525,171.30955365738555 Q 526.3348000201968,168.30955365738555 531,171.30955365738555;M 525,171.30955365738555 Q 526.3348000201968,168.30955365738555 531,171.30955365738555;M 528,173.30955365738555 Q 527.000880012118,172.30955365738555 528,173.30955365738555;M 528,173.30955365738555 Q 527.000880012118,172.30955365738555 528,173.30955365738555" keyTimes="0;0.8924;0.9159;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+                       values="M 525,163.24546716520854 Q 524.000880012118,162.24546716520854 525,163.24546716520854;M 525,163.24546716520854 Q 524.000880012118,162.24546716520854 525,163.24546716520854;M 522,161.24546716520854 Q 523.3348000201968,158.24546716520854 528,161.24546716520854;M 522,161.24546716520854 Q 523.3348000201968,158.24546716520854 528,161.24546716520854;M 525,163.24546716520854 Q 524.000880012118,162.24546716520854 525,163.24546716520854;M 525,163.24546716520854 Q 524.000880012118,162.24546716520854 525,163.24546716520854" keyTimes="0;0.8924;0.9159;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
+
+          <line x1="528" y1="189" x2="528" y2="189"
+                stroke="#30a14e" stroke-width="2.4302108969037364" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8624;0.8682;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="189;189;165.32442857997376;165.32442857997376;189;189" keyTimes="0;0.8624;0.9212;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="528;530.8182056389023;528"
+                     dur="2.759725824231373s" begin="cycle.begin+15.659999999999998s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 528,189 Q 529.4091028194512,189 528,189" stroke="none"
+                  fill="#30a14e" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8947;0.9094;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 528,168.32442857997376 Q 528.8454616916707,167.32442857997376 528,168.32442857997376;M 528,168.32442857997376 Q 528.8454616916707,167.32442857997376 528,168.32442857997376;M 525,166.32442857997376 Q 529.4091028194512,163.32442857997376 531,166.32442857997376;M 525,166.32442857997376 Q 529.4091028194512,163.32442857997376 531,166.32442857997376;M 528,168.32442857997376 Q 528.8454616916707,167.32442857997376 528,168.32442857997376;M 528,168.32442857997376 Q 528.8454616916707,167.32442857997376 528,168.32442857997376" keyTimes="0;0.8947;0.9182;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <ellipse cx="522" cy="187" rx="0" ry="0" fill="#30a14e" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.3;0.3;0;0" keyTimes="0;0.8706;0.8882;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="rx" values="0;0;8;8;0;0" keyTimes="0;0.8706;0.9;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="ry" values="0;0;4;4;0;0" keyTimes="0;0.8706;0.9;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </ellipse>
+        
 
         <path d="M 516.5,206 L 527.5,206 L 529,220 L 515,220 Z"
               fill="#40c463" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.8259;0.8494;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-23: 24 contributions</title>
+          <title>2026-11-23: 25 contributions</title>
         </path>
       
 
@@ -18832,7 +19100,7 @@
         <path d="M 516.5,223 L 527.5,223 L 529,237 L 515,237 Z"
               fill="#40c463" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.8282;0.8518;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-24: 23 contributions</title>
+          <title>2026-11-24: 25 contributions</title>
         </path>
       
 
@@ -18917,7 +19185,7 @@
         <path d="M 516.5,240 L 527.5,240 L 529,254 L 515,254 Z"
               fill="#30a14e" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.8306;0.8541;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-25: 38 contributions</title>
+          <title>2026-11-25: 39 contributions</title>
         </path>
       
 
@@ -19035,7 +19303,7 @@
         <path d="M 516.5,257 L 527.5,257 L 529,271 L 515,271 Z"
               fill="#40c463" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.8329;0.8565;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-26: 17 contributions</title>
+          <title>2026-11-26: 18 contributions</title>
         </path>
       
 
@@ -19104,7 +19372,7 @@
         <path d="M 516.5,274 L 527.5,274 L 529,288 L 515,288 Z"
               fill="#40c463" opacity="0">
           <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.8353;0.8588;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
-          <title>2026-11-27: 21 contributions</title>
+          <title>2026-11-27: 23 contributions</title>
         </path>
       
 
@@ -19185,6 +19453,161 @@
                        values="M 528,254.91766549101158 Q 527.4380261314889,253.91766549101158 528,254.91766549101158;M 528,254.91766549101158 Q 527.4380261314889,253.91766549101158 528,254.91766549101158;M 525,252.91766549101158 Q 527.0633768858147,249.91766549101158 531,252.91766549101158;M 525,252.91766549101158 Q 527.0633768858147,249.91766549101158 531,252.91766549101158;M 528,254.91766549101158 Q 527.4380261314889,253.91766549101158 528,254.91766549101158;M 528,254.91766549101158 Q 527.4380261314889,253.91766549101158 528,254.91766549101158" keyTimes="0;0.9041;0.9276;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
             </path>
           
+
+        <path d="M 516.5,291 L 527.5,291 L 529,305 L 515,305 Z"
+              fill="#216e39" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.8376;0.8612;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          <title>2026-11-28: 57 contributions</title>
+        </path>
+      
+
+        <g opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.8435;0.8512;0.8741;0.92;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          <line x1="522" y1="291" x2="522" y2="291" stroke="#7dc97d" stroke-width="1.5" stroke-linecap="round">
+            <animate attributeName="y2" values="291;291;286;286;291;291" keyTimes="0;0.8435;0.8612;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </line>
+          <ellipse cx="520" cy="286" rx="2" ry="1.5" fill="#9be9a8" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.8;0.8;0;0" keyTimes="0;0.8524;0.8641;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="524" cy="286" rx="2" ry="1.5" fill="#9be9a8" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.8;0.8;0;0" keyTimes="0;0.8553;0.8671;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </ellipse>
+        </g>
+      
+
+          <line x1="516" y1="291" x2="516" y2="291"
+                stroke="#085520" stroke-width="1.9925075494404154" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8671;0.8729;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;259.95179159431336;259.95179159431336;291;291" keyTimes="0;0.8671;0.9259;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="516;519.2223378600263;516"
+                     dur="2.075724001269555s" begin="cycle.begin+15.739999999999998s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 516,291 Q 517.6111689300132,291 516,291" stroke="none"
+                  fill="#085520" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.8994;0.9141;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 516,262.95179159431336 Q 516.9667013580079,261.95179159431336 516,262.95179159431336;M 516,262.95179159431336 Q 516.9667013580079,261.95179159431336 516,262.95179159431336;M 513,260.95179159431336 Q 517.6111689300132,257.95179159431336 519,260.95179159431336;M 513,260.95179159431336 Q 517.6111689300132,257.95179159431336 519,260.95179159431336;M 516,262.95179159431336 Q 516.9667013580079,261.95179159431336 516,262.95179159431336;M 516,262.95179159431336 Q 516.9667013580079,261.95179159431336 516,262.95179159431336" keyTimes="0;0.8994;0.9229;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="518.4" y1="291" x2="518.4" y2="291"
+                stroke="#216e39" stroke-width="2.5290321902994948" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8694;0.8753;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;238.95979762690877;238.95979762690877;291;291" keyTimes="0;0.8694;0.9282;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="518.4;516.8483637866979;518.4"
+                     dur="2.718104504988878s" begin="cycle.begin+15.779999999999998s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 518.4,291 Q 517.6241818933489,291 518.4,291" stroke="none"
+                  fill="#216e39" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.9018;0.9165;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 518.4,241.95979762690877 Q 517.9345091360093,240.95979762690877 518.4,241.95979762690877;M 518.4,241.95979762690877 Q 517.9345091360093,240.95979762690877 518.4,241.95979762690877;M 515.4,239.95979762690877 Q 517.6241818933489,236.95979762690877 521.4,239.95979762690877;M 515.4,239.95979762690877 Q 517.6241818933489,236.95979762690877 521.4,239.95979762690877;M 518.4,241.95979762690877 Q 517.9345091360093,240.95979762690877 518.4,241.95979762690877;M 518.4,241.95979762690877 Q 517.9345091360093,240.95979762690877 518.4,241.95979762690877" keyTimes="0;0.9018;0.9253;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="520.8" y1="291" x2="520.8" y2="291"
+                stroke="#35824d" stroke-width="2.391806738576503" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8718;0.8776;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;255.62863158708387;255.62863158708387;291;291" keyTimes="0;0.8718;0.9306;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="520.8;521.8234130711;520.8"
+                     dur="2.058766354193358s" begin="cycle.begin+15.819999999999999s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 520.8,291 Q 521.31170653555,291 520.8,291" stroke="none"
+                  fill="#35824d" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.9041;0.9188;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 520.8,258.6286315870839 Q 521.10702392133,257.6286315870839 520.8,258.6286315870839;M 520.8,258.6286315870839 Q 521.10702392133,257.6286315870839 520.8,258.6286315870839;M 517.8,256.6286315870839 Q 521.31170653555,253.62863158708387 523.8,256.6286315870839;M 517.8,256.6286315870839 Q 521.31170653555,253.62863158708387 523.8,256.6286315870839;M 520.8,258.6286315870839 Q 521.10702392133,257.6286315870839 520.8,258.6286315870839;M 520.8,258.6286315870839 Q 521.10702392133,257.6286315870839 520.8,258.6286315870839" keyTimes="0;0.9041;0.9276;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="523.2" y1="291" x2="523.2" y2="291"
+                stroke="#085520" stroke-width="2.4309767627541077" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8741;0.88;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;244.81427240417906;244.81427240417906;291;291" keyTimes="0;0.8741;0.9329;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="523.2;519.7213181821601;523.2"
+                     dur="2.7767059612484446s" begin="cycle.begin+15.859999999999998s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 523.2,291 Q 521.4606590910801,291 523.2,291" stroke="none"
+                  fill="#085520" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.9065;0.9212;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 523.2,247.81427240417906 Q 522.1563954546481,246.81427240417906 523.2,247.81427240417906;M 523.2,247.81427240417906 Q 522.1563954546481,246.81427240417906 523.2,247.81427240417906;M 520.2,245.81427240417906 Q 521.4606590910801,242.81427240417906 526.2,245.81427240417906;M 520.2,245.81427240417906 Q 521.4606590910801,242.81427240417906 526.2,245.81427240417906;M 523.2,247.81427240417906 Q 522.1563954546481,246.81427240417906 523.2,247.81427240417906;M 523.2,247.81427240417906 Q 522.1563954546481,246.81427240417906 523.2,247.81427240417906" keyTimes="0;0.9065;0.93;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="525.6" y1="291" x2="525.6" y2="291"
+                stroke="#216e39" stroke-width="2.171723156472035" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8765;0.8824;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;253.39816598642847;253.39816598642847;291;291" keyTimes="0;0.8765;0.9353;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="525.6;527.9374922640542;525.6"
+                     dur="2.5461059490640765s" begin="cycle.begin+15.899999999999999s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 525.6,291 Q 526.7687461320271,291 525.6,291" stroke="none"
+                  fill="#216e39" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.9088;0.9235;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 525.6,256.39816598642847 Q 526.3012476792163,255.39816598642847 525.6,256.39816598642847;M 525.6,256.39816598642847 Q 526.3012476792163,255.39816598642847 525.6,256.39816598642847;M 522.6,254.39816598642847 Q 526.7687461320271,251.39816598642847 528.6,254.39816598642847;M 522.6,254.39816598642847 Q 526.7687461320271,251.39816598642847 528.6,254.39816598642847;M 525.6,256.39816598642847 Q 526.3012476792163,255.39816598642847 525.6,256.39816598642847;M 525.6,256.39816598642847 Q 526.3012476792163,255.39816598642847 525.6,256.39816598642847" keyTimes="0;0.9088;0.9324;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <line x1="528" y1="291" x2="528" y2="291"
+                stroke="#35824d" stroke-width="2.5437740477962505" stroke-linecap="round" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0.85;0;0" keyTimes="0;0.8788;0.8847;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="y2" values="291;291;246.45066188183682;246.45066188183682;291;291" keyTimes="0;0.8788;0.9376;0.95;0.955;1" keySplines="0 0 1 1;0.05 0.9 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" calcMode="spline" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="x2"
+                     values="528;526.2329555778524;528"
+                     dur="1.6468768939063012s" begin="cycle.begin+15.939999999999998s" repeatCount="indefinite"/>
+          </line>
+        
+
+            <path d="M 528,291 Q 527.1164777889262,291 528,291" stroke="none"
+                  fill="#35824d" opacity="0">
+              <animate attributeName="opacity" values="0;0;0.6;0.6;0;0" keyTimes="0;0.9112;0.9259;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+              <animate attributeName="d"
+                       values="M 528,249.45066188183682 Q 527.4698866733557,248.45066188183682 528,249.45066188183682;M 528,249.45066188183682 Q 527.4698866733557,248.45066188183682 528,249.45066188183682;M 525,247.45066188183682 Q 527.1164777889262,244.45066188183682 531,247.45066188183682;M 525,247.45066188183682 Q 527.1164777889262,244.45066188183682 531,247.45066188183682;M 528,249.45066188183682 Q 527.4698866733557,248.45066188183682 528,249.45066188183682;M 528,249.45066188183682 Q 527.4698866733557,248.45066188183682 528,249.45066188183682" keyTimes="0;0.9112;0.9347;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            </path>
+          
+
+          <ellipse cx="522" cy="289" rx="0" ry="0" fill="#216e39" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.3;0.3;0;0" keyTimes="0;0.8847;0.9024;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="rx" values="0;0;8;8;0;0" keyTimes="0;0.8847;0.9141;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <animate attributeName="ry" values="0;0;4;4;0;0" keyTimes="0;0.8847;0.9141;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </ellipse>
+        
+
+          <line x1="522" y1="241" x2="522" y2="236"
+                stroke="#30a14e" stroke-width="1.2" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.7;0.7;0;0" keyTimes="0;0.9259;0.9435;0.95;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+          </line>
+        
+
+          <g opacity="0">
+            <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9318;0.9553;0.955;1" dur="17s" begin="cycle.begin" repeatCount="indefinite"/>
+            <circle cx="525.5" cy="233" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="523.0815594803123" cy="236.32869780703302" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="519.1684405196877" cy="235.05724838302365" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="519.1684405196877" cy="230.94275161697635" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="523.0815594803123" cy="229.67130219296695" r="2.5" fill="#ff6b9d" opacity="0.85"/>
+            <circle cx="522" cy="233" r="2" fill="#ffd93d">
+              <animate attributeName="r" values="1.8;2.5;1.8" dur="3s" begin="cycle.begin+15.839999999999998s" repeatCount="indefinite"/>
+            </circle>
+          </g>
+        
   </g>
 
   <!-- LEGO Minifigure -->
