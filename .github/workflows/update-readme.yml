@@ -21,12 +21,12 @@ jobs:
     uses: ./.github/workflows/3d-contrib.yml
     secrets: inherit
 
-  generate-lego:
-    needs: generate-3d
-    uses: ./.github/workflows/lego-contribution-garden.yml
+  # 전용 브랜치에만 푸시해 main에 커밋하는 다른 작업과 부딪히지 않는다
+  generate-eotteonyang-garden:
+    uses: ./.github/workflows/eotteonyang-garden.yml
     secrets: inherit
 
   generate-streak-stats:
-    needs: generate-lego
+    needs: generate-3d
     uses: ./.github/workflows/streak-stats.yml
     secrets: inherit

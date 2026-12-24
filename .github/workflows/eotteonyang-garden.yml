@@ -1,0 +1,37 @@
+name: 🐱 Generate Eotteonyang Garden
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # 공개 저장소에서는 비공개 저장소의 액션을 uses로 바로 쓸 수 없어 읽기 전용 배포 키로 받아온다
+      - uses: actions/checkout@v4
+        with:
+          repository: eottabom/private-playground
+          ssh-key: ${{ secrets.PRIVATE_PLAYGROUND_DEPLOY_KEY }}
+          persist-credentials: false
+          sparse-checkout: eotteonyang-garden
+          path: private-playground
+
+      - uses: ./private-playground/eotteonyang-garden
+        with:
+          github_username: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          output_dir: garden
+
+      # GIF가 매일 약 1.7MB라 기록이 쌓이지 않게 전용 브랜치를 덮어쓴다
+      - name: Push GIFs to the eotteonyang-garden branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: eotteonyang-garden
+          build_dir: garden
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -79,7 +79,10 @@ Currently I am in charge of community platform in NCSOFT, and more than 150+APIs
   <img src="https://raw.githubusercontent.com/eottabom/eottabom/main/output/streak-stats.svg" width="32%" alt=""/>
 </p>
 
-<img src="https://raw.githubusercontent.com/eottabom/eottabom/main/output/lego-garden.svg" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eottabom/eottabom/eotteonyang-garden/eotteonyang-garden-dark.gif" />
+  <img src="https://raw.githubusercontent.com/eottabom/eottabom/eotteonyang-garden/eotteonyang-garden-light.gif" alt="어떠냥이 씨를 뿌리고 물을 주는 GitHub 잔디 정원" width="100%" />
+</picture>
 
 <img src="https://raw.githubusercontent.com/eottabom/eottabom/main/profile-3d-contrib/profile-green-animate.svg" width="100%" />
 
